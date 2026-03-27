@@ -1,0 +1,6 @@
+Nome: Maria Vitoria
+curso: programador Full Stack 
+Escola SENAI cel. Auton Furtado
+
+Escolaridade: 1º ano do ensino médio
+idade: 14
